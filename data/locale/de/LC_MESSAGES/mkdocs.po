@@ -29,7 +29,7 @@
 msgid ""
 msgstr ""
 ""
-"PO-Revision-Date: 2026-10-15 12:05:11+0000\n"
+"PO-Revision-Date: 2026-11-02 12:05:12+0000\n"
 "X-POT-Import-Date: 2026-09-18 16:05:18+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -245,7 +245,7 @@ msgstr "Bibliotheken nach Programmiersprache durchsuchen"
 #: get-started/browse-languages.md:block 2 (paragraph)
 #: use-content/content.md:block 10 (paragraph)
 msgid "API client libraries make it easier to write code that interacts with an API. Visit this list to browse popular libraries for the MediaWiki API by programming language."
-msgstr ""
+msgstr "API-Clientbibliotheken erleichtern das Schreiben von Code, der mit einer API interagiert. Besuche diese Liste, um beliebte Bibliotheken für die MediaWiki-API zu finden, sortiert nach Programmiersprache."
 
 #: build-tools/apis.md:block 8 (unordered list)
 #: get-started/browse-languages.md:block 3 (unordered list)
@@ -261,12 +261,12 @@ msgstr "Die API benutzen"
 #: build-tools/apis.md:block 10 (paragraph) use-content/content.md:block 13
 #: (paragraph)
 msgid "The MediaWiki API gives you programmatic access to content on any Wikimedia wiki. You can use the API to search and display wiki pages, get media files, edit pages, and manage wikis."
-msgstr ""
+msgstr "Die MediaWiki-API ermöglicht den programmatischen Zugriff auf Inhalte in jedem Wikimedia-Wiki. Du kannst die API nutzen, um Wiki-Seiten zu suchen und anzeigen zu lassen, Mediendateien abzurufen, Seiten zu bearbeiten und Wikis zu verwalten."
 
 #: build-tools/apis.md:block 11 (unordered list) use-content/content.md:block
 #: 14 (unordered list)
 msgid "[Read more on mediawiki.org](https://www.mediawiki.org/wiki/Special:MyLanguage/API:Action_API)"
-msgstr ""
+msgstr "[Weiterlesen auf mediawiki.org](https://www.mediawiki.org/wiki/Special:MyLanguage/API:Action_API)"
 
 #: build-tools/apis.md:block 11 (unordered list) use-content/content.md:block
 #: 14 (unordered list)
@@ -281,7 +281,7 @@ msgstr "Inhalte am Stück herunterladen"
 #: build-tools/apis.md:block 13 (paragraph) use-content/content.md:block 16
 #: (paragraph) use-content/data.md:block 10 (paragraph)
 msgid "Access free downloads of wiki content and data that you can use in research, offline reading, bot editing, and other projects."
-msgstr ""
+msgstr "Greife auf freie Downloads von Wiki-Inhalten und Daten zu, die du für Forschung, Offline-Lesen, Bot-Bearbeitung und andere Projekte verwenden kannst."
 
 #: build-tools/apis.md:block 14 (unordered list) use-content/content.md:block
 #: 17 (unordered list) use-content/data.md:block 11 (unordered list)
@@ -294,7 +294,7 @@ msgstr "Wiki-Datenbanken abfragen"
 
 #: build-tools/apis.md:block 16 (paragraph)
 msgid "Wiki replicas are anonymized versions of the databases that back Wikimedia's production sites. Use Quarry to run and share SQL queries."
-msgstr ""
+msgstr "Wiki-Replicas sind anonymisierte Versionen der Datenbanken, die den Produktionsseiten von Wikimedia zugrunde liegen. Verwende Quarry, um SQL-Abfragen auszuführen und zu teilen."
 
 #: build-tools/apis.md:block 17 (unordered list)
 msgid "[Visit Quarry](https://quarry.wmcloud.org/)"
@@ -312,7 +312,7 @@ msgstr "Dein erstes Werkzeug erstellen"
 #: build-tools/get-started.md:block 4 (paragraph)
 #: build-tools/tutorials.md:block 4 (paragraph)
 msgid "Learn how to edit wiki pages using Python and the Pywikibot framework. This tutorial helps you get started quickly using only your browser."
-msgstr ""
+msgstr "Lerne, wie du Wiki-Seiten mit Python und dem Pywikibot-Framework bearbeitest. Dieses Tutorial hilft dir, schnell nur mit deinem Browser loszulegen."
 
 #: build-tools/get-started.md:block 5 (unordered list)
 #: build-tools/tutorials.md:block 5 (unordered list)
@@ -325,7 +325,7 @@ msgstr "Mehr über das Erstellen und Ausführen von Bots lernen"
 
 #: build-tools/get-started.md:block 7 (paragraph)
 msgid "Bots help maintain wikis by performing repetitive tasks. Get started creating and running bots by learning about best practices."
-msgstr ""
+msgstr "Bots helfen bei der Wartung von Wikis, indem sie wiederkehrende Aufgaben ausführen. Beginne mit der Erstellung und dem Betreiben von Bots, indem du bewährte Vorgehensweisen kennenlernst."
 
 #: build-tools/get-started.md:block 8 (unordered list)
 msgid "[Read more on mediawiki.org](https://www.mediawiki.org/wiki/Special:MyLanguage/Manual:Creating_a_bot)"
@@ -333,11 +333,11 @@ msgstr "[Weiterlesen auf mediawiki.org](https://www.mediawiki.org/wiki/Special:M
 
 #: build-tools/get-started.md:block 9 (header)
 msgid "Best practices for open source tools"
-msgstr ""
+msgstr "Bewährte Vorgehensweisen für Open-Source-Werkzeuge"
 
 #: build-tools/get-started.md:block 10 (paragraph)
 msgid "New to open source? Get tips to help you develop successful tools and bots, including choosing a license, publishing the code, and writing docs."
-msgstr ""
+msgstr "Neu bei Open Source? Erhalte Tipps zur Entwicklung erfolgreicher Werkzeuge und Bots, darunter die Wahl einer Lizenz, die Veröffentlichung des Codes und das Schreiben von Dokumentation."
 
 #: build-tools/get-started.md:block 11 (unordered list)
 msgid "[Read more on Wikitech](https://wikitech.wikimedia.org/wiki/Help:Toolforge/Developing_successful_tools)"
@@ -354,7 +354,7 @@ msgstr "Skripte in deinem Browser ausführen"
 
 #: build-tools/host-tools.md:block 4 (paragraph)
 msgid "PAWS is a free, cloud-hosted playground for creating scripts and data visualizations related to Wikimedia projects. Log in with your Wikimedia account and create a notebook to get started."
-msgstr ""
+msgstr "PAWS ist eine freie, cloudbasierte Testumgebung zum Erstellen von Skripten und Datenvisualisierungen für Wikimedia-Projekte. Melde dich mit deinem Wikimedia-Konto an und erstelle ein Notebook, um loszulegen."
 
 #: build-tools/host-tools.md:block 5 (unordered list)
 msgid "[Visit PAWS](https://hub-paws.wmcloud.org/)"
