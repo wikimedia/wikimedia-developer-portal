@@ -814,36 +814,48 @@ msgid ""
 "mediawiki.org](https://www.mediawiki.org/wiki/Special:MyLanguage/Outreach_programs)"
 msgstr ""
 
-#: community/grow.md:block 6 (header) get-started/wikimedia-tech.md:block 6
+#: community/grow.md:block 6 (header)
+msgid "Capacity Exchange"
+msgstr ""
+
+#: community/grow.md:block 7 (paragraph)
+msgid "Connect, learn, and share skills with Wikimedians."
+msgstr ""
+
+#: community/grow.md:block 8 (unordered list)
+msgid "[Visit CapX](https://capx.toolforge.org/)"
+msgstr ""
+
+#: community/grow.md:block 9 (header) get-started/wikimedia-tech.md:block 6
 #: (header)
 msgid "Videos and tech talks"
 msgstr ""
 
-#: community/grow.md:block 7 (paragraph) get-started/wikimedia-tech.md:block 7
-#: (paragraph)
+#: community/grow.md:block 10 (paragraph) get-started/wikimedia-tech.md:block
+#: 7 (paragraph)
 msgid ""
 "Learn about Wikimedia technology through recorded presentations from the "
 "community."
 msgstr ""
 
-#: community/grow.md:block 8 (unordered list)
+#: community/grow.md:block 11 (unordered list)
 #: get-started/wikimedia-tech.md:block 8 (unordered list)
 msgid ""
 "[Visit the YouTube "
 "channel](https://www.youtube.com/user/watchmediawiki/videos)"
 msgstr ""
 
-#: community/grow.md:block 9 (header)
+#: community/grow.md:block 12 (header)
 msgid "Tech ambassadors"
 msgstr ""
 
-#: community/grow.md:block 10 (paragraph)
+#: community/grow.md:block 13 (paragraph)
 msgid ""
 "Volunteer your skills to help Wikimedians resolve technical issues and "
 "connect developers with local wikis."
 msgstr ""
 
-#: community/grow.md:block 11 (unordered list)
+#: community/grow.md:block 14 (unordered list)
 msgid ""
 "[Read more on Meta-"
 "Wiki](https://meta.wikimedia.org/wiki/Special:MyLanguage/Tech/Ambassadors)"
