@@ -1,0 +1,12 @@
+---
+title: Capacity Exchange
+description: The CapX backend powers the server for a platform that helps Wikimedians learn and share skills.
+links:
+  - url: https://github.com/wikimediabrasil/capx-backend/tree/dev/docs
+    label: Read the docs
+  - url: https://github.com/wikimediabrasil/capx-backend/blob/dev/README.md#contributing
+    label: Contribute
+  - url: https://github.com/wikimediabrasil/capx-backend
+    label: Get the source code
+categories:
+  - contribute-python

@@ -1,0 +1,12 @@
+---
+title: Capacity Exchange
+description: Built with TypeScript, the CapX frontend powers the web interface for a platform that helps Wikimedians learn and share skills.
+links:
+  - url: https://github.com/wikimediabrasil/capx-frontend/blob/dev/README.md
+    label: Read the docs
+  - url: https://github.com/wikimediabrasil/capx-frontend/blob/dev/README.md#contributing
+    label: Contribute
+  - url: https://github.com/wikimediabrasil/capx-frontend
+    label: Get the source code
+categories:
+  - contribute-javascript
