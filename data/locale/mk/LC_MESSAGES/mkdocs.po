@@ -23,7 +23,7 @@
 msgid ""
 msgstr ""
 ""
-"PO-Revision-Date: 2026-11-05 12:04:29+0000\n"
+"PO-Revision-Date: 2026-11-23 12:05:21+0000\n"
 "X-POT-Import-Date: 2026-11-04 22:30:21+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -667,15 +667,15 @@ msgstr "[Прочитајте повеќе на mediawiki.org](https://www.media
 #: community/grow.md:block 6 (header) contribute/by-language.md:block 3
 #: (header)
 msgid "Capacity Exchange"
-msgstr ""
+msgstr "Размена на капацитети"
 
 #: community/grow.md:block 7 (paragraph)
 msgid "Connect, learn, and share skills with Wikimedians."
-msgstr ""
+msgstr "Поврзете се, учете и споделувајте вештини со викимедијанци."
 
 #: community/grow.md:block 8 (unordered list)
 msgid "[Visit CapX](https://capx.toolforge.org/)"
-msgstr ""
+msgstr "[Појдете на CapX](https://capx.toolforge.org/)"
 
 #: community/grow.md:block 9 (header) get-started/wikimedia-tech.md:block 6
 #: (header)
@@ -879,19 +879,19 @@ msgstr ""
 
 #: contribute/by-language.md:block 4 (paragraph)
 msgid "The CapX backend powers the server for a platform that helps Wikimedians learn and share skills."
-msgstr ""
+msgstr "Предницата на CapX е одговорна за семрежниот посредник за подлога која им помага на викимедијанците да учат и споделуваат вештини."
 
 #: contribute/by-language.md:block 5 (unordered list)
 msgid "[Read the docs](https://github.com/wikimediabrasil/capx-backend/tree/dev/docs)"
-msgstr ""
+msgstr "[Прочитајте ги документите](https://github.com/wikimediabrasil/capx-backend/tree/dev/docs)"
 
 #: contribute/by-language.md:block 5 (unordered list)
 msgid "[Contribute](https://github.com/wikimediabrasil/capx-backend/blob/dev/README.md#contributing)"
-msgstr ""
+msgstr "[Учествувајте](https://github.com/wikimediabrasil/capx-backend/blob/dev/README.md#contributing)"
 
 #: contribute/by-language.md:block 5 (unordered list)
 msgid "[Get the source code](https://github.com/wikimediabrasil/capx-backend)"
-msgstr ""
+msgstr "[Добијте го изворниот код](https://github.com/wikimediabrasil/capx-backend)"
 
 #: contribute/by-language.md:block 9 (header)
 #, optional
@@ -917,19 +917,19 @@ msgstr ""
 
 #: contribute/by-language.md:block 14 (paragraph)
 msgid "Built with TypeScript, the CapX frontend powers the web interface for a platform that helps Wikimedians learn and share skills."
-msgstr ""
+msgstr "Изградена со TypeScript, предницата на CapX е одговорна за семрежниот посредник за подлога која им помага на викимедијанците да учат и споделуваат вештини."
 
 #: contribute/by-language.md:block 15 (unordered list)
 msgid "[Read the docs](https://github.com/wikimediabrasil/capx-frontend/blob/dev/README.md)"
-msgstr ""
+msgstr "[Прочитајте ги документите](https://github.com/wikimediabrasil/capx-frontend/blob/dev/README.md)"
 
 #: contribute/by-language.md:block 15 (unordered list)
 msgid "[Contribute](https://github.com/wikimediabrasil/capx-frontend/blob/dev/README.md#contributing)"
-msgstr ""
+msgstr "[Учествувајте](https://github.com/wikimediabrasil/capx-frontend/blob/dev/README.md#contributing)"
 
 #: contribute/by-language.md:block 15 (unordered list)
 msgid "[Get the source code](https://github.com/wikimediabrasil/capx-frontend)"
-msgstr ""
+msgstr "[Добијте го изворниот код](https://github.com/wikimediabrasil/capx-frontend)"
 
 #: contribute/by-language.md:block 16 (header)
 #, optional
