@@ -24,7 +24,7 @@
 msgid ""
 msgstr ""
 ""
-"PO-Revision-Date: 2026-11-05 12:04:29+0000\n"
+"PO-Revision-Date: 2026-11-26 12:05:23+0000\n"
 "X-POT-Import-Date: 2026-11-04 22:30:21+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -45,11 +45,11 @@ msgstr "Znajdź dokumentację techniczną i nawiąż kontakt ze społecznościam
 
 #: mkdocs.yml:site_author
 msgid "Wikimedia Foundation and contributors"
-msgstr "Fundacja Wikimedia i współredaktorzy"
+msgstr "Wikimedia Foundation i współredaktorzy"
 
 #: mkdocs.yml:copyright
 msgid "Copyright &copy; Wikimedia Foundation and contributors"
-msgstr "Copyright &copy; Fundacja Wikimedia i współredaktorzy"
+msgstr "Copyright &copy; Wikimedia Foundation i współredaktorzy"
 
 #: mkdocs.yml:extra.footer_links.0
 msgid "Privacy policy"
@@ -746,7 +746,7 @@ msgstr "Zasady bezpieczeństwa"
 
 #: community/tech-ops.md:block 10 (paragraph)
 msgid "Read security policies for the MediaWiki platform and the Wikimedia Foundation."
-msgstr "Przeczytaj zasady bezpieczeństwa platformy MediaWiki i Fundacji Wikimedia."
+msgstr "Przeczytaj zasady bezpieczeństwa platformy MediaWiki i Wikimedia Foundation."
 
 #: community/tech-ops.md:block 11 (unordered list)
 msgid "[Read more on mediawiki.org](https://www.mediawiki.org/wiki/Special:MyLanguage/Security)"
@@ -758,7 +758,7 @@ msgstr "Wdrożenia oprogramowania"
 
 #: community/tech-ops.md:block 13 (paragraph)
 msgid "Track software deployments to Wikimedia Foundation servers."
-msgstr "Śledź wdrożenia oprogramowania na serwerach Fundacji Wikimedia."
+msgstr "Śledź wdrożenia oprogramowania na serwerach Wikimedia Foundation."
 
 #: community/tech-ops.md:block 14 (unordered list)
 msgid "[Read more on Wikitech](https://wikitech.wikimedia.org/wiki/Deployments)"
