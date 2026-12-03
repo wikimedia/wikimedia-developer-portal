@@ -24,7 +24,7 @@
 msgid ""
 msgstr ""
 ""
-"PO-Revision-Date: 2026-11-05 12:04:29+0000\n"
+"PO-Revision-Date: 2026-12-03 12:05:05+0000\n"
 "X-POT-Import-Date: 2026-11-04 22:30:21+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -79,7 +79,7 @@ msgstr ""
 #: build-tools/get-started.md:block 1 (header) get-started/index.md:meta.title
 #: get-started/index.md:title
 msgid "Get started"
-msgstr "Fir unzefänken"
+msgstr "Ufänken"
 
 #: mkdocs.yml:navigation use-content/index.md:meta.title
 #: use-content/index.md:title
@@ -112,7 +112,7 @@ msgstr "Fannt technesch Dokumentatioun a verbannt Iech mat der Entwécklercommun
 
 #: index.md:block 2 (paragraph)
 msgid "[Get started](get-started/){ .md-button }"
-msgstr ""
+msgstr "[Ufänken](get-started/){ .md-button }"
 
 #: index.md:block 4 (header)
 msgid "[Use Wikimedia content and data](use-content/)"
